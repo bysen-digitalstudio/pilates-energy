@@ -1,0 +1,328 @@
+<!DOCTYPE html>
+<html lang="ca">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Pilates Energy · Viladecans</title>
+<meta name="description" content="Centre de Pilates a Viladecans amb atenció propera i personalitzada.">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><path d='M5 30V16a11 11 0 0 1 22 0v14z' fill='%2371826a'/></svg>">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600&family=Newsreader:opsz,wght@6..72,300;6..72,400&display=swap" rel="stylesheet">
+<style>
+:root{--crema:#f7f2e9;--blanc:#fdfbf7;--salvia:#7f9178;--fosc:#55664f;--sorra:#e8dcc8;--marro:#5c4a3c;--serif:'Newsreader',Georgia,serif}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:80px}
+body{font:400 1.02rem/1.75 'Figtree',system-ui,sans-serif;background:var(--crema);color:var(--marro);overflow-x:hidden}
+img{display:block;width:100%;height:100%;object-fit:cover;background:var(--sorra)}
+a{color:inherit}
+h1,h2,h3{font-family:var(--serif);font-weight:300;line-height:1.08;letter-spacing:-.015em;text-wrap:balance}
+h1{font-size:clamp(2.9rem,7vw,6rem)}
+h2{font-size:clamp(2.2rem,4.6vw,3.8rem);margin-bottom:1.5rem}
+h3{font-size:1.65rem;margin-bottom:.5rem}
+.wrap{width:min(1180px,100% - 2.5rem);margin:auto}
+section{padding:clamp(4.5rem,10vw,9rem) 0;position:relative}
+.btn{display:inline-block;padding:.85rem 1.7rem;border-radius:99px;border:1px solid var(--fosc);background:var(--fosc);color:var(--blanc);font:500 .95rem 'Figtree',sans-serif;text-decoration:none;cursor:pointer;transition:transform .3s,background .3s}
+.btn:hover{transform:translateY(-2px);background:var(--marro)}
+.btn.alt{background:transparent;color:var(--fosc)}
+.btn.alt:hover{color:var(--blanc);background:var(--fosc)}
+:focus-visible{outline:2px solid var(--marro);outline-offset:3px}
+header{position:fixed;inset:0 0 auto;z-index:10;background:rgba(247,242,233,.92);backdrop-filter:blur(10px)}
+header .wrap{display:flex;align-items:center;justify-content:space-between;height:76px;gap:1rem}
+.logo{font:400 1.45rem var(--serif);text-decoration:none;white-space:nowrap}
+nav{display:flex;gap:1.7rem}
+nav a{text-decoration:none;font-size:.95rem;background:linear-gradient(var(--salvia),var(--salvia)) 0 100%/0 1px no-repeat;transition:background-size .3s}
+nav a:hover{background-size:100% 1px}
+.tools{display:flex;align-items:center;gap:.8rem}
+.lang button,#burger{background:none;border:0;color:inherit;font:inherit;cursor:pointer;padding:.3rem}
+.lang button[aria-pressed=true]{font-weight:600;border-bottom:2px solid var(--salvia)}
+#burger{display:none}
+.hero{padding-top:120px;display:grid;grid-template-columns:1.1fr .9fr;gap:4vw;align-items:center;min-height:100svh}
+.hero p{max-width:30rem;margin:1.8rem 0 2.2rem;font-size:1.13rem}
+.acts{display:flex;flex-wrap:wrap;gap:.8rem}
+.arch{position:relative;height:min(76svh,720px);min-height:420px}
+.arch img{border-radius:999px 999px 14px 14px}
+.arch::before{content:"";position:absolute;inset:-18px -18px 40px;border:1px solid var(--salvia);border-bottom:0;border-radius:999px 999px 0 0;pointer-events:none}
+/* transiciones orgánicas entre fondos */
+.wave{position:absolute;left:0;bottom:100%;width:100%;height:clamp(40px,8vw,120px);fill:currentColor;display:block;margin-bottom:-1px}
+#centre{background:var(--blanc);color:var(--marro)}
+#classes{background:var(--salvia);color:var(--blanc)}
+#classes .body{color:#fff}
+#filosofia{background:var(--sorra)}
+#galeria{background:var(--crema)}
+#contacte{background:var(--blanc)}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:clamp(2rem,7vw,7rem);align-items:center}
+.duo{display:grid;grid-template-columns:3fr 2fr;gap:1rem;align-items:end}
+.duo img:first-child{aspect-ratio:3/4;border-radius:14px 120px 14px 14px}
+.duo img:last-child{aspect-ratio:2/3;border-radius:14px;margin-bottom:-2.5rem}
+#classes{background:var(--fosc)}
+.cl{display:grid;grid-template-columns:.85fr 1.15fr;gap:clamp(2rem,6vw,6rem)}
+.cl figure{aspect-ratio:4/5;border-radius:160px 14px;overflow:hidden}
+.ben{list-style:none;margin-top:2rem}
+.ben li{padding:1.5rem 0;border-top:1px solid rgba(255,255,255,.3)}
+.rosa{background:var(--blanc);padding:clamp(2rem,4vw,3.5rem);border-radius:260px 260px 16px 16px;text-align:center}
+.rosa strong{display:block;font:300 clamp(5rem,11vw,9rem)/1.1 var(--serif);color:var(--fosc);padding-top:2rem}
+.rosa h3{font-size:2.3rem}
+.gal{display:grid;grid-template-columns:repeat(12,1fr);grid-auto-rows:clamp(60px,7vw,95px);gap:1rem}
+.gal img{border-radius:14px}
+.gal figure:nth-child(1){grid-area:span 5/span 7}
+.gal figure:nth-child(2){grid-area:span 4/span 5}
+.gal figure:nth-child(3){grid-area:span 5/span 5}
+.gal figure:nth-child(4){grid-area:span 4/span 7}
+.note{font-size:.82rem;margin-top:1rem;opacity:.8}
+address{font-style:normal}
+dt{font-weight:600;margin-top:1.2rem}
+form{display:grid;gap:.8rem;margin-top:2rem}
+input,textarea{width:100%;font:inherit;color:inherit;background:var(--crema);border:1px solid var(--sorra);border-radius:12px;padding:.8rem 1rem}
+form .btn{justify-self:start}
+iframe{width:100%;height:100%;min-height:460px;border:0;border-radius:16px;filter:sepia(.25) saturate(.7)}
+footer{background:var(--sorra);padding:2.5rem 0;text-align:center}
+.js .rv{opacity:0;transform:translateY(18px);transition:opacity .9s,transform .9s}
+.js .rv.on{opacity:1;transform:none}
+
+/* === Segunda pasada: detalles === */
+section{isolation:isolate;overflow-x:clip}
+#centre::after,#filosofia::after,#contacte::after,.hero::after{content:"";position:absolute;z-index:-1;pointer-events:none;width:38vw;aspect-ratio:1;border-radius:50%;background:radial-gradient(closest-side,#7f917833,transparent)}
+.hero{position:relative;isolation:isolate}
+.hero::after{left:-18vw;bottom:0}
+#centre::after{right:0;top:0}
+#filosofia::after{left:0;bottom:0;background:radial-gradient(closest-side,#fdfbf7cc,transparent)}
+#contacte::after{right:0;bottom:0}
+.rings{position:absolute;z-index:-1;width:min(420px,60vw);fill:none;stroke:currentColor;stroke-width:1;opacity:.22;pointer-events:none}
+.arch::after{content:"";position:absolute;z-index:-1;inset:30% -40px -30px 30%;background:var(--sorra);border-radius:60% 40% 55% 45%}
+.pill{position:absolute;left:-28px;bottom:48px;background:var(--blanc);padding:.8rem 1.4rem;border-radius:99px;font:300 1.25rem var(--serif);box-shadow:0 14px 34px #5c4a3c26}
+.frase{display:flex;align-items:center;justify-content:center;gap:1.5rem;margin-top:clamp(4rem,8vw,6rem);text-align:center;font:300 clamp(1.6rem,3.2vw,2.5rem)/1.3 var(--serif);color:var(--fosc)}
+.frase::before,.frase::after{content:"";flex:1;max-width:140px;height:18px;background:url("data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 140 18' preserveAspectRatio='none'><path d='M0 9Q35 -5 70 9T140 9' fill='none' stroke='%237f9178'/></svg>") 0 0/100% 100%}
+.ico{width:46px;height:46px;fill:none;stroke:currentColor;stroke-width:1.3;stroke-linecap:round;stroke-linejoin:round;flex:none}
+.ben li{display:flex;gap:1.3rem;align-items:flex-start;border:1px solid #ffffff2e;border-radius:40px 14px;padding:1.5rem;margin-bottom:1rem;background:#ffffff0d;transition:transform .35s,background .35s}
+.ben li:hover{transform:translateY(-4px);background:#ffffff1c}
+.cl figure{overflow:visible;position:relative}
+.cl figure img{border-radius:160px 14px;position:relative}
+.cl figure::before{content:"";position:absolute;inset:22px -18px -18px 22px;border:1px solid #e8dcc888;border-radius:160px 14px}
+.rosa{box-shadow:0 30px 60px #5c4a3c1a;outline:1px solid #7f917866;outline-offset:-14px;transition:transform .35s}
+.js .rosa.on:hover{transform:translateY(-5px)}
+.gal figure{overflow:hidden;border-radius:14px}
+.gal img{transition:transform .8s}
+.gal figure:hover img{transform:scale(1.04)}
+.info{display:flex;gap:1rem;align-items:center;background:var(--crema);border-radius:14px 44px;padding:1.3rem 1.5rem;color:var(--fosc)}
+.info address{color:var(--marro)}
+table{width:100%;border-collapse:separate;border-spacing:0 4px;margin-top:2rem;font-variant-numeric:tabular-nums}
+caption{text-align:left;font:300 1.7rem var(--serif);margin-bottom:.6rem}
+th,td{padding:.55rem 1rem;border-bottom:1px solid var(--sorra);font-weight:400;text-align:left}
+td{text-align:right;white-space:nowrap}
+tr.hoy>*{background:#7f917829;border-color:transparent;font-weight:700}
+tr.hoy th{border-radius:99px 0 0 99px}
+tr.hoy td{border-radius:0 99px 99px 0}
+tr.hoy th::after{content:"Avui";margin-left:.7rem;padding:.1rem .6rem;border-radius:99px;background:var(--fosc);color:#fff;font-size:.72rem;font-weight:500}
+:root:lang(es) tr.hoy th::after{content:"Hoy"}
+@media(max-width:960px){.pill{left:8px;bottom:20px}.arch::after{right:-10px}}
+@media(max-width:960px){
+ #burger{display:block}
+ .tools>.btn{display:none}
+ nav{position:absolute;top:76px;left:0;right:0;flex-direction:column;gap:0;padding:.5rem 1.5rem 1.5rem;background:var(--crema);border-radius:0 0 28px 28px;box-shadow:0 18px 30px #5c4a3c22;visibility:hidden;opacity:0;transition:.25s}
+ nav.open{visibility:visible;opacity:1}
+ nav a{font:300 1.8rem var(--serif);padding:.45rem 0}
+ .hero,.two,.cl{grid-template-columns:1fr}
+ .hero{gap:3rem;padding-bottom:6rem}
+ .arch{height:65svh}
+}
+@media(max-width:600px){
+ .logo{font-size:1.2rem}
+ .gal{grid-template-columns:1fr;grid-auto-rows:auto}
+ .gal figure:nth-child(n){grid-area:auto;aspect-ratio:4/3}
+}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}.js .rv{opacity:1;transform:none}}
+/* === Ajustes responsive === */
+main{overflow-x:clip}
+@media(max-width:960px),(pointer:coarse){.logo,.lang button,address a{display:inline-flex;align-items:center;justify-content:center;min-height:44px;min-width:44px}}
+@media(max-width:960px){#burger{display:inline-flex;align-items:center;justify-content:center;min-width:44px;min-height:44px}}
+@media(min-width:961px) and (pointer:coarse){nav a{padding:.5rem 0}}
+@media(max-width:960px){nav{max-height:calc(100vh - 76px);overflow-y:auto}.cl figure,.rosa{width:100%;max-width:520px;justify-self:center}}
+@media(max-width:600px){.ben li{gap:.9rem;padding:1.25rem}.ben .ico{width:34px;height:34px}}
+</style>
+</head>
+<body>
+<header>
+ <div class="wrap">
+  <a class="logo" href="#inici">Pilates Energy</a>
+  <nav id="menu">
+   <a href="#inici" data-es="Inicio">Inici</a>
+   <a href="#centre" data-es="El centro">El centre</a>
+   <a href="#classes" data-es="Clases">Classes</a>
+   <a href="#filosofia" data-es="Filosofía">Filosofia</a>
+   <a href="#contacte" data-es="Contacto">Contacte</a>
+  </nav>
+  <div class="tools">
+   <div class="lang"><button data-lang="ca" aria-pressed="true">CAT</button>/<button data-lang="es" aria-pressed="false">ES</button></div>
+   <a class="btn" href="#contacte" data-es="Contactar">Contactar</a>
+   <button id="burger" aria-controls="menu" aria-expanded="false" aria-label="Menú">☰</button>
+  </div>
+ </div>
+</header>
+<main>
+<div class="wrap hero" id="inici">
+ <div>
+  <h1 data-es="Muévete con calma. Encuentra tu equilibrio.">Mou-te amb calma. Troba el teu equilibri.</h1>
+  <p data-es="Un espacio de Pilates en Viladecans donde el movimiento se cuida y cada persona recibe atención cercana.">Un espai de Pilates a Viladecans on es cuida el moviment i cada persona rep una atenció propera.</p>
+  <div class="acts">
+   <a class="btn" href="#centre" data-es="Descubre el centro">Descobreix el centre</a>
+   <a class="btn alt" href="#contacte" data-es="Contacta con nosotros">Contacta amb nosaltres</a>
+  </div>
+ </div>
+ <div class="arch"><img data-p="8769176" fetchpriority="high" alt="Pràctica de Pilates en reformer" data-alt-es="Práctica de Pilates en reformer"><span class="pill" data-es="Respira y muévete">Respira i mou-te</span></div>
+</div>
+
+<section id="centre">
+ <svg class="wave" style="color:var(--blanc)" viewBox="0 0 1440 120" preserveAspectRatio="none" aria-hidden="true"><path d="M0 80C260 0 520 10 780 60s480 50 660-30V120H0Z"/></svg>
+ <svg class="rings" style="right:-140px;top:3rem;color:#55664f" viewBox="0 0 200 200" aria-hidden="true"><circle cx="100" cy="100" r="98"/><circle cx="112" cy="100" r="74"/><circle cx="124" cy="100" r="50"/></svg>
+ <div class="wrap two">
+  <div class="rv">
+   <h2 data-es="Un lugar para volver a tu cuerpo">Un lloc per tornar al teu cos</h2>
+   <p data-es="Pilates Energy es un espacio dedicado al movimiento y al bienestar. Aquí la práctica se entiende sin prisas: prestando atención a cómo te mueves, cómo respiras y qué necesitas.">Pilates Energy és un espai dedicat al moviment i al benestar. Aquí la pràctica s’entén sense presses: posant atenció a com et mous, com respires i què necessites.</p>
+  </div>
+  <div class="duo rv">
+   <img data-p="8769164" loading="lazy" alt="Grup practicant Pilates en un estudi lluminós" data-alt-es="Grupo practicando Pilates en un estudio luminoso">
+   <img data-p="8769177" loading="lazy" alt="Exercicis de Pilates amb cèrcol" data-alt-es="Ejercicios de Pilates con aro">
+  </div>
+ </div>
+  <p class="wrap frase rv" data-es="Moverse bien empieza por escucharse.">Moure’s bé comença per escoltar-se.</p>
+</section>
+
+<section id="classes">
+ <svg class="wave" style="color:var(--fosc)" viewBox="0 0 1440 120" preserveAspectRatio="none" aria-hidden="true"><path d="M0 40C220 110 500 110 760 60S1220 0 1440 70V120H0Z"/></svg>
+ <svg class="rings" style="left:-180px;bottom:2rem;color:#fff" viewBox="0 0 200 200" aria-hidden="true"><circle cx="100" cy="100" r="98"/><circle cx="112" cy="100" r="74"/><circle cx="124" cy="100" r="50"/></svg>
+ <div class="wrap cl">
+  <figure class="rv"><img data-p="8769168" loading="lazy" alt="Treball del centre del cos en reformer" data-alt-es="Trabajo del centro del cuerpo en reformer"></figure>
+  <div class="rv">
+   <h2 data-es="Cómo se practica Pilates">Com es practica el Pilates</h2>
+   <p data-es="Movimientos controlados, coordinados con la respiración. Importa más hacer bien cada gesto que repetirlo muchas veces.">Moviments controlats, coordinats amb la respiració. Importa més fer bé cada gest que repetir-lo moltes vegades.</p>
+   <ul class="ben">
+    <li><svg class="ico" viewBox="0 0 48 48" aria-hidden="true"><circle cx="24" cy="24" r="20"/><circle cx="24" cy="24" r="11"/><circle cx="24" cy="24" r="3"/></svg><div><h3 data-es="Fuerza desde el centro">Força des del centre</h3><p data-es="Se trabaja la musculatura del abdomen y la espalda, base de cada movimiento.">Es treballa la musculatura de l’abdomen i l’esquena, base de cada moviment.</p></div></li>
+    <li><svg class="ico" viewBox="0 0 48 48" aria-hidden="true"><circle cx="26" cy="8" r="4"/><path d="M25 15c-8 8 6 14-2 27M24 21l13 5"/></svg><div><h3 data-es="Movilidad y postura">Mobilitat i postura</h3><p data-es="Ayuda a ganar flexibilidad y a tomar conciencia de cómo te colocas.">Ajuda a guanyar flexibilitat i a prendre consciència de com et col·loques.</p></div></li>
+    <li><svg class="ico" viewBox="0 0 48 48" aria-hidden="true"><ellipse cx="24" cy="39" rx="17" ry="5"/><ellipse cx="24" cy="27" rx="12" ry="5"/><ellipse cx="24" cy="16" rx="7" ry="4"/></svg><div><h3 data-es="Equilibrio y calma">Equilibri i calma</h3><p data-es="La concentración y la respiración convierten la sesión en un rato para ti.">La concentració i la respiració converteixen la sessió en una estona per a tu.</p></div></li>
+   </ul>
+  </div>
+ </div>
+</section>
+
+<section id="filosofia">
+ <svg class="wave" style="color:var(--sorra)" viewBox="0 0 1440 120" preserveAspectRatio="none" aria-hidden="true"><path d="M0 70C360 130 620 0 960 30s380 70 480 40V120H0Z"/></svg>
+ <div class="wrap two">
+  <div class="rv">
+   <h2 data-es="Cada cuerpo, su ritmo">Cada cos, el seu ritme</h2>
+   <p data-es="No todos partimos del mismo punto. Por eso los ejercicios se adaptan a las necesidades de cada persona, con un trato cercano y atención a los detalles.">No tothom parteix del mateix punt. Per això els exercicis s’adapten a les necessitats de cada persona, amb un tracte proper i atenció als detalls.</p>
+   <p style="margin-top:1rem" data-es="Si tienes alguna molestia, lesión o duda, coméntalo antes de empezar.">Si tens alguna molèstia, lesió o dubte, comenta-ho abans de començar.</p>
+  </div>
+  <div class="rosa rv">
+   <strong aria-hidden="true">R</strong>
+   <h3>Rosa</h3>
+   <p data-es="Profesora de Pilates Energy. La persona que te acompaña en la práctica.">Professora de Pilates Energy. La persona que t’acompanya en la pràctica.</p>
+   <p style="margin-top:1.5rem"><a class="btn alt" target="_blank" rel="noopener" href="https://wa.me/34607587258" data-es="Habla con Rosa o el centro">Parla amb la Rosa o el centre</a></p>
+  </div>
+ </div>
+  <p class="wrap frase rv" data-es="Sin comparaciones. A tu ritmo.">Sense comparacions. Al teu ritme.</p>
+</section>
+
+<section id="galeria">
+ <svg class="wave" style="color:var(--crema)" viewBox="0 0 1440 120" preserveAspectRatio="none" aria-hidden="true"><path d="M0 30C300 0 560 100 860 90S1260 20 1440 40V120H0Z"/></svg>
+ <div class="wrap">
+  <h2 data-es="En movimiento">En moviment</h2>
+  <div class="gal">
+   <figure class="rv"><img data-p="8769163" loading="lazy" alt="Tres dones en reformers" data-alt-es="Tres mujeres en reformers"></figure>
+   <figure class="rv"><img data-p="8769175" loading="lazy" alt="Acompanyament durant un exercici" data-alt-es="Acompañamiento durante un ejercicio"></figure>
+   <figure class="rv"><img data-p="6111580" loading="lazy" alt="Guia en una sessió de reformer" data-alt-es="Guía en una sesión de reformer"></figure>
+   <figure class="rv"><img data-p="6111627" loading="lazy" alt="Exercicis de Pilates a terra" data-alt-es="Ejercicios de Pilates en suelo"></figure>
+  </div>
+  <p class="note" data-es="Imágenes de ambiente de Pexels.">Imatges d’ambient de Pexels.</p>
+ </div>
+</section>
+
+<section id="contacte">
+ <svg class="wave" style="color:var(--blanc)" viewBox="0 0 1440 120" preserveAspectRatio="none" aria-hidden="true"><path d="M0 90C240 20 520 0 800 55s480 45 640 5V120H0Z"/></svg>
+ <div class="wrap two">
+  <div>
+   <h2 data-es="Ven a conocernos">Vine a conèixer-nos</h2>
+   <div class="info"><svg class="ico" viewBox="0 0 48 48" aria-hidden="true"><path d="M24 44S10 29 10 19a14 14 0 0 1 28 0c0 10-14 25-14 25z"/><circle cx="24" cy="19" r="5"/></svg><address><strong>Pilates Energy</strong><br>Carrer de la Mare de Déu de Montserrat, 108<br>Viladecans (Barcelona)<br><a href="tel:+34607587258">607 58 72 58</a></address></div>
+   <table><caption data-es="Horarios">Horaris</caption><tbody>
+<tr data-day="1"><th scope="row"><span data-es="Lunes">Dilluns</span></th><td>09:00 – 21:30</td></tr>
+<tr data-day="2"><th scope="row"><span data-es="Martes">Dimarts</span></th><td>09:00 – 22:30</td></tr>
+<tr data-day="3"><th scope="row"><span data-es="Miércoles">Dimecres</span></th><td>09:00 – 21:30</td></tr>
+<tr data-day="4"><th scope="row"><span data-es="Jueves">Dijous</span></th><td>10:00 – 21:30</td></tr>
+<tr data-day="5"><th scope="row"><span data-es="Viernes">Divendres</span></th><td>10:00 – 22:30</td></tr>
+<tr data-day="6"><th scope="row"><span data-es="Sábado">Dissabte</span></th><td data-es="Cerrado">Tancat</td></tr>
+<tr data-day="0"><th scope="row"><span data-es="Domingo">Diumenge</span></th><td data-es="Cerrado">Tancat</td></tr>
+</tbody></table>
+   <form id="form">
+    <input id="nom" required autocomplete="name" placeholder="El teu nom" data-ph-es="Tu nombre" aria-label="Nom" data-al-es="Nombre">
+    <textarea id="msg" rows="3" required placeholder="Què voldries saber?" data-ph-es="¿Qué te gustaría saber?" aria-label="Missatge" data-al-es="Mensaje"></textarea>
+    <button class="btn" data-es="Enviar por WhatsApp">Enviar per WhatsApp</button>
+   </form>
+  </div>
+  <iframe title="Mapa de Pilates Energy" loading="lazy" src="https://maps.google.com/maps?q=Carrer%20de%20la%20Mare%20de%20D%C3%A9u%20de%20Montserrat%20108%2C%20Viladecans&z=17&output=embed"></iframe>
+ </div>
+</section>
+</main>
+<footer><p class="logo">Pilates Energy</p><p>Carrer de la Mare de Déu de Montserrat, 108 · Viladecans</p></footer>
+<script>
+const $$=s=>document.querySelectorAll(s);
+// Fotos adaptadas al tamaño de pantalla
+$$('img[data-p]').forEach(i=>{
+  const u=w=>`https://images.pexels.com/photos/${i.dataset.p}/pexels-photo-${i.dataset.p}.jpeg?auto=compress&cs=tinysrgb&w=${w}`;
+  i.sizes='(max-width:960px) 100vw, 50vw';
+  i.srcset=[600,1000,1600].map(w=>u(w)+' '+w+'w').join(',');
+  i.src=u(1000);
+});
+// Idioma: el catalán está en el HTML y el castellano en data-*
+function swap(sel,es,get,set,lang){
+  $$(sel).forEach(e=>{
+    e.ca??={}; e.ca[es]??=get(e);
+    set(e,lang==='es'?e.getAttribute(es):e.ca[es]);
+  });
+}
+function setLang(l){
+  swap('[data-es]','data-es',e=>e.textContent,(e,v)=>e.textContent=v,l);
+  [['data-alt-es','alt'],['data-ph-es','placeholder'],['data-al-es','aria-label']].forEach(([d,a])=>
+    swap(`[${d}]`,d,e=>e.getAttribute(a),(e,v)=>e.setAttribute(a,v),l));
+  document.documentElement.lang=l;
+  document.querySelector('iframe').title=l==='es'?'Mapa de ubicación de Pilates Energy':'Mapa de Pilates Energy';
+  document.querySelector('meta[name=description]').content=l==='es'?'Centro de Pilates en Viladecans con atención cercana y personalizada.':'Centre de Pilates a Viladecans amb atenció propera i personalitzada.';
+  $$('[data-lang]').forEach(b=>b.setAttribute('aria-pressed',b.dataset.lang===l));
+  try{localStorage.setItem('pe-lang',l)}catch(e){}
+}
+$$('[data-lang]').forEach(b=>b.onclick=()=>setLang(b.dataset.lang));
+try{if(localStorage.getItem('pe-lang')==='es')setLang('es')}catch(e){}
+// Menú móvil
+const menu=document.getElementById('menu'),burger=document.getElementById('burger');
+function toggle(open){menu.classList.toggle('open',open);burger.setAttribute('aria-expanded',open);burger.textContent=open?'✕':'☰'}
+burger.onclick=()=>toggle(!menu.classList.contains('open'));
+menu.onclick=e=>{if(e.target.tagName==='A')toggle(false)};
+matchMedia('(min-width:961px)').addEventListener('change',()=>toggle(false));
+addEventListener('keydown',e=>{if(e.key==='Escape')toggle(false)});
+// Formulario a WhatsApp
+document.getElementById('form').onsubmit=e=>{
+  e.preventDefault();
+  const n=document.getElementById('nom').value.trim(),m=document.getElementById('msg').value.trim();
+  if(!n||!m){document.getElementById(n?'msg':'nom').value='';e.target.reportValidity();return}
+  const t=(document.documentElement.lang==='es'?`Hola, soy ${n}. `:`Hola, soc ${n}. `)+m;
+  window.open('https://wa.me/34607587258?text='+encodeURIComponent(t),'_blank','noopener');
+};
+// Día actual según el dispositivo (se revisa cada minuto y al volver a la pestaña)
+function markToday(){
+  const d=new Date().getDay();
+  $$('tr[data-day]').forEach(r=>{
+    const hoy=+r.dataset.day===d;
+    r.classList.toggle('hoy',hoy);
+    hoy?r.setAttribute('aria-current','date'):r.removeAttribute('aria-current');
+  });
+}
+markToday();
+setInterval(markToday,60000);
+document.addEventListener('visibilitychange',markToday);
+// Aparición al hacer scroll
+if('IntersectionObserver' in window){
+  document.documentElement.classList.add('js');
+  const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('on');io.unobserve(e.target)}}),{threshold:.1});
+  $$('.rv').forEach(e=>io.observe(e));
+}
+</script>
+</body>
+</html>
